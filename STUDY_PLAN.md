@@ -1,42 +1,42 @@
-# Study Plan — 20 weeks (13 Jul → 29 Nov 2026)
+# Study Plan — 20 weeks (6 Jul → 22 Nov 2026)
 
-**Goal:** NHS BI Analyst-ready portfolio — 3 shipped projects, applying from ~23 Nov 2026.
-**Budget:** ~1 hr weekdays, ~3 hrs weekend days. Plan assumes some sessions get missed — that's built in.
+**Goal:** NHS BI Analyst-ready portfolio — 3 shipped projects, applying from ~22 Nov 2026.
+**Budget:** ~1 hr weekdays, ~3 hrs weekend days.
 **Rule:** skills are learned *inside* projects. Max 20 min tutorial/reading per session, then hands-on against real data.
 
 ## Phases
 
-### Phase 0 — Setup (Mon 13 Jul – Sun 19 Jul)
-- [ ] Install PostgreSQL + a client (pgAdmin or DBeaver)
-- [ ] Create Tableau Public account
-- [ ] Push this repo to GitHub, pin it on profile
-- [ ] Download one month of A&E data, load one table, run one query
+### Phase 0 — Setup (Mon 6 Jul – Wed 9 Jul) ✓
+- [x] Install PostgreSQL + a client (pgAdmin or DBeaver)
+- [x] Create Tableau Public account
+- [x] Push this repo to GitHub, pin it on profile
+- [x] Download one month of A&E data, load one table, run one query
 - [ ] **LinkedIn post #1:** "Starting an NHS data portfolio, building in public"
 
-### Phase 1 — Project 1: A&E dashboard (Mon 20 Jul – Sun 23 Aug, 5 weeks)
+### Phase 1 — Project 1: A&E dashboard (Thu 10 Jul – Sun 14 Aug, 5 weeks)
 - SQL: joins refresh, GROUP BY/HAVING, CASE, date functions — driven by the 8 analysis questions in [01-ae-attendances/SESSIONS.md](01-ae-attendances/SESSIONS.md)
 - Tableau: connect to data, bar/line charts, first dashboard, publish to Tableau Public
 - Final week = catch-up/polish only, no new material
-- **Ship Sun 23 Aug** → LinkedIn post #2 with dashboard screenshot
+- **Ship Sun 14 Aug** → LinkedIn post #2 with dashboard screenshot
 
-### Phase 2 — Project 2: Prescribing costs (Mon 24 Aug – Sun 4 Oct, 6 weeks)
+### Phase 2 — Project 2: Prescribing costs (Mon 15 Aug – Sun 25 Sep, 6 weeks)
 - SQL: **CTEs** (weeks 1–2), **window functions** (weeks 3–4: `RANK`, `LAG`, `SUM OVER`), indexes when queries crawl
 - Tableau: calculated fields, parameters, dashboard actions/filters
 - Final week = catch-up/polish only
-- **Ship Sun 4 Oct** → LinkedIn post #3
+- **Ship Sun 25 Sep** → LinkedIn post #3
 
-### Phase 3 — Project 3: MHSDS capstone (Mon 5 Oct – Sun 15 Nov, 6 weeks)
+### Phase 3 — Project 3: MHSDS capstone (Mon 26 Sep – Sun 6 Nov, 6 weeks)
 - Read 2–3 scripts from [nhsengland/MHSDS](https://github.com/nhsengland/MHSDS), translate T-SQL idioms to Postgres, credit it in the README
 - Full BI workflow: staging tables → cleaned views → analysis queries → multi-view dashboard with drill-down
 - Final week = catch-up/polish only
-- **Ship Sun 15 Nov** → LinkedIn post #4
+- **Ship Sun 6 Nov** → LinkedIn post #4
 
-### Phase 4 — Polish + launch (Mon 16 Nov – Sun 29 Nov, 2 weeks)
+### Phase 4 — Polish + launch (Mon 7 Nov – Sun 20 Nov, 2 weeks)
 - Portfolio README polish, screenshots everywhere, CV bullets drafted from each project README
 - **LinkedIn post #5:** full portfolio
-- **Start applying ~Mon 23 Nov**
+- **Start applying ~Mon 13 Nov**
 
-## Session protocol (the ADHD part — follow this, not motivation)
+## Session protocol
 
 1. **Sunday, 15 min — card next week.** Write one session card per line in the project's SESSIONS.md: exact task, exact file. Weekday sessions must start with zero decisions.
 2. **Weekday session shape (1 hr):**

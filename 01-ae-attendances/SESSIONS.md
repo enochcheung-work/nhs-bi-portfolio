@@ -1,4 +1,4 @@
-# Session cards — Project 1: A&E (20 Jul – 23 Aug)
+# Session cards — Project 1: A&E (10 Jul – 14 Aug)
 
 One card per session. Do the card, commit, tick it, write the resume hook. Weekend blocks marked 🏋️ (high-friction work).
 
@@ -17,7 +17,7 @@ One card per session. Do the card, commit, tick it, write the resume hook. Weeke
 
 🎨 **Curiosity slot:** any question of your own against this data — counts as a full session.
 
-## Week 1 (20–26 Jul) — load one month
+## Week 1 (10–16 Jul) — load one month
 - [ ] Mon: download latest monthly file, convert to CSV, save to `data/` per data/README layout
 - [ ] Tue: adjust `01_create_tables.sql` columns to match real file; create table
 - [ ] Wed: `\copy` the CSV in; fix load errors (there will be some — that's the lesson)
@@ -26,7 +26,7 @@ One card per session. Do the card, commit, tick it, write the resume hook. Weeke
 - [ ] 🏋️ Sat (3h): answer Q2 (breach rate); 20 min reading: aggregate functions + HAVING
 - [ ] 🏋️ Sun (3h): load 11 more months (loop the download/convert/copy routine); card week 2
 
-## Week 2 (27 Jul – 2 Aug) — trends
+## Week 2 (17–23 Jul) — trends
 - [ ] Mon: Q3 (attendance trend) — GROUP BY period
 - [ ] Tue: Q4 (performance trend vs 95%)
 - [ ] Wed: Q5 (type-1 vs type-3, CASE)
@@ -35,7 +35,7 @@ One card per session. Do the card, commit, tick it, write the resume hook. Weeke
 - [ ] 🏋️ Sat: Q7 (volume buckets); 20 min reading: CASE in aggregations
 - [ ] 🏋️ Sun: Q8 (year-on-year self-join — hardest query, fresh weekend brain); card week 3
 
-## Week 3 (3–9 Aug) — Tableau basics
+## Week 3 (24–30 Jul) — Tableau basics
 - [ ] Mon: connect Tableau Public to CSV export of Q3 result; first line chart
 - [ ] Tue: bar chart of Q2 (worst breach rates)
 - [ ] Wed: trend chart with 95% reference line (Q4)
@@ -44,7 +44,7 @@ One card per session. Do the card, commit, tick it, write the resume hook. Weeke
 - [ ] 🏋️ Sat: rough dashboard: combine 4 charts on one canvas
 - [ ] 🏋️ Sun: dashboard layout pass; card week 4
 
-## Week 4 (10–16 Aug) — dashboard polish
+## Week 4 (31 Jul – 6 Aug) — dashboard polish
 - [ ] Mon: add filters (provider, month range)
 - [ ] Tue: titles, captions, source note ("Source: NHS England A&E statistics")
 - [ ] Wed: mobile/size check, fix overflow
@@ -53,7 +53,7 @@ One card per session. Do the card, commit, tick it, write the resume hook. Weeke
 - [ ] 🏋️ Sat: write README findings (3 bullets, each backed by a query)
 - [ ] 🏋️ Sun: full read-through as a recruiter would; card week 5
 
-## Week 5 (17–23 Aug) — catch-up / ship. No new material.
+## Week 5 (7–14 Aug) — catch-up / ship. No new material.
 - [ ] Mon–Fri: finish any unticked cards, else polish or rest
 - [ ] 🏋️ Sat: final polish; update root README table with dashboard link
 - [ ] 🏋️ Sun: **SHIP.** LinkedIn post #2 with screenshot. Card Project 2 week 1.

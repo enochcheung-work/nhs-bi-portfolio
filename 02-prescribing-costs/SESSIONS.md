@@ -1,8 +1,8 @@
-# Session cards — Project 2: Prescribing (24 Aug – 4 Oct)
+# Session cards — Project 2: Prescribing (15 Aug – 25 Sep)
 
 Week 1 pre-carded; card weeks 2–6 each Sunday (15 min). Analysis questions below drive the SQL learning: Q1–3 need CTEs, Q4–7 need window functions.
 
-**Resume hook (always current):** _starts 24 Aug — card 1_
+**Resume hook (always current):** _starts 15 Aug — card 1_
 
 ## Analysis questions
 
@@ -17,7 +17,7 @@ Week 1 pre-carded; card weeks 2–6 each Sunday (15 min). Analysis questions bel
 
 🎨 **Curiosity slot:** e.g. "how much does the NHS spend on my own prescription?"
 
-## Week 1 (24–30 Aug) — get data flowing
+## Week 1 (15–21 Aug) — get data flowing
 - [ ] Mon: explore the EPD portal; pull one month × one BNF chapter via API/filtered download
 - [ ] Tue: adjust `01_create_tables.sql` to the real header; create table; load the small pull
 - [ ] Wed: sanity queries — row count, distinct drugs, total cost; note oddities in 02_load_clean.sql
@@ -31,4 +31,4 @@ Week 1 pre-carded; card weeks 2–6 each Sunday (15 min). Analysis questions bel
 - Week 3: Q4–Q5; 20-min reads: RANK/PARTITION BY, then LAG; add indexes, measure before/after
 - Week 4: Q6–Q7; start Tableau charts from query extracts
 - Week 5: dashboard build — parameters (drug picker), actions
-- Week 6 (28 Sep – 4 Oct): catch-up/polish only. **SHIP Sun 4 Oct.** LinkedIn post #3.
+- Week 6 (19–25 Sep): catch-up/polish only. **SHIP Sun 25 Sep.** LinkedIn post #3.

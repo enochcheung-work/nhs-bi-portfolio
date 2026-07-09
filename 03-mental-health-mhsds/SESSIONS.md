@@ -1,8 +1,8 @@
-# Session cards — Project 3: MHSDS capstone (5 Oct – 15 Nov)
+# Session cards — Project 3: MHSDS capstone (26 Sep – 6 Nov)
 
 Week 1 pre-carded; card the rest each Sunday. By now the protocol is habit — this project is about **depth**: layered SQL and a dashboard that could sit in an NHS interview.
 
-**Resume hook (always current):** _starts 5 Oct — card 1_
+**Resume hook (always current):** _starts 26 Sep — card 1_
 
 ## Analysis themes (refine into concrete questions in week 1)
 
@@ -14,7 +14,7 @@ Week 1 pre-carded; card the rest each Sunday. By now the protocol is habit — t
 
 🎨 **Curiosity slot:** the MHSDS measure list is huge — pick any measure that intrigues you.
 
-## Week 1 (5–11 Oct) — data + reference code
+## Week 1 (26 Sep – 2 Oct) — data + reference code
 - [ ] Mon: browse latest publication; download main CSV + metadata file
 - [ ] Tue: load into `mhsds_staging`; row counts by breakdown level
 - [ ] Wed: read metadata file; shortlist ~10 measure IDs for the themes above
@@ -28,7 +28,7 @@ Week 1 pre-carded; card the rest each Sunday. By now the protocol is habit — t
 - Week 3: themes 3–4; window functions for growth rates
 - Week 4: theme 5 + best-of queries into Tableau; start multi-view dashboard
 - Week 5: dashboard drill-down actions (national → ICB → provider), polish
-- Week 6 (9–15 Nov): catch-up/polish only. **SHIP Sun 15 Nov.** LinkedIn post #4.
+- Week 6 (31 Oct – 6 Nov): catch-up/polish only. **SHIP Sun 6 Nov.** LinkedIn post #4.
 
-## Then: Phase 4 (16–29 Nov)
-Portfolio polish, CV bullets from READMEs, LinkedIn post #5, **apply from ~23 Nov**.
+## Then: Phase 4 (7–20 Nov)
+Portfolio polish, CV bullets from READMEs, LinkedIn post #5, **apply from ~13 Nov**.
