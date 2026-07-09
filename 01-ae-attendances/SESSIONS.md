@@ -51,7 +51,7 @@ One card per session. Do the card, commit, tick it, write the resume hook. Weeke
 - [ ] Thu: publish to Tableau Public; link works logged out?
 - [ ] Fri: screenshot dashboard → `tableau/`
 - [ ] 🏋️ Sat: write README findings (3 bullets, each backed by a query)
-- [ ] 🏋️ Sun: full read-through as a recruiter would; card week 5
+- [ ] 🏋️ Sun: full professional review; card week 5
 
 ## Week 5 (7–14 Aug) — catch-up / ship. No new material.
 - [ ] Mon–Fri: finish any unticked cards, else polish or rest

@@ -31,4 +31,4 @@ Week 1 pre-carded; card the rest each Sunday. By now the protocol is habit — t
 - Week 6 (31 Oct – 6 Nov): catch-up/polish only. **SHIP Sun 6 Nov.** LinkedIn post #4.
 
 ## Then: Phase 4 (7–20 Nov)
-Portfolio polish, CV bullets from READMEs, LinkedIn post #5, **apply from ~13 Nov**.
+Portfolio polish, findings from READMEs, LinkedIn post #5, **capstone complete ~13 Nov**.

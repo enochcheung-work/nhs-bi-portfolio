@@ -1,6 +1,6 @@
 # Study Plan — 20 weeks (6 Jul → 22 Nov 2026)
 
-**Goal:** NHS BI Analyst-ready portfolio — 3 shipped projects, applying from ~22 Nov 2026.
+**Goal:** NHS BI capstone portfolio — 3 shipped projects, completed by 22 Nov 2026.
 **Budget:** ~1 hr weekdays, ~3 hrs weekend days.
 **Rule:** skills are learned *inside* projects. Max 20 min tutorial/reading per session, then hands-on against real data.
 
@@ -31,10 +31,10 @@
 - Final week = catch-up/polish only
 - **Ship Sun 6 Nov** → LinkedIn post #4
 
-### Phase 4 — Polish + launch (Mon 7 Nov – Sun 20 Nov, 2 weeks)
-- Portfolio README polish, screenshots everywhere, CV bullets drafted from each project README
-- **LinkedIn post #5:** full portfolio
-- **Start applying ~Mon 13 Nov**
+### Phase 4 — Polish + showcase (Mon 7 Nov – Sun 20 Nov, 2 weeks)
+- Portfolio README polish, screenshots everywhere, project findings drafted from each project README
+- **LinkedIn post #5:** capstone portfolio complete
+- **Capstone complete ~Mon 13 Nov**
 
 ## Session protocol
 
