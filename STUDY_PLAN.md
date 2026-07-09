@@ -1,7 +1,7 @@
-# Study Plan — 20 weeks (6 Jul → 22 Nov 2026)
+# Study Plan — 15 weeks (6 Jul → 26 Oct 2026)
 
-**Goal:** NHS BI capstone portfolio — 3 shipped projects, completed by 22 Nov 2026.
-**Budget:** ~1 hr weekdays, ~3 hrs weekend days.
+**Goal:** NHS BI capstone portfolio — 3 shipped projects, completed by 26 Oct 2026.
+**Budget:** ~2 hr weekdays, ~6 hrs weekend days.
 **Rule:** skills are learned *inside* projects. Max 20 min tutorial/reading per session, then hands-on against real data.
 
 ## Phases
@@ -19,31 +19,31 @@
 - Final week = catch-up/polish only, no new material
 - **Ship Sun 14 Aug** → LinkedIn post #2 with dashboard screenshot
 
-### Phase 2 — Project 2: Prescribing costs (Mon 15 Aug – Sun 25 Sep, 6 weeks)
-- SQL: **CTEs** (weeks 1–2), **window functions** (weeks 3–4: `RANK`, `LAG`, `SUM OVER`), indexes when queries crawl
+### Phase 2 — Project 2: Prescribing costs (Mon 15 Aug – Sun 12 Sep, 4 weeks)
+- SQL: **CTEs** (weeks 1–2 with retrieval practice), **window functions** (weeks 3–4: `RANK`, `LAG`, `SUM OVER`), interleaving both concepts
 - Tableau: calculated fields, parameters, dashboard actions/filters
-- Final week = catch-up/polish only
-- **Ship Sun 25 Sep** → LinkedIn post #3
+- Learning approach: spacing effect (CTEs resurface in week 3–4), elaboration (solve same question both ways), retrieval checks (solve cold Fri/Thu)
+- **Ship Sun 12 Sep** → LinkedIn post #3
 
-### Phase 3 — Project 3: MHSDS capstone (Mon 26 Sep – Sun 6 Nov, 6 weeks)
+### Phase 3 — Project 3: MHSDS capstone (Mon 13 Sep – Sun 11 Oct, 4 weeks)
 - Read 2–3 scripts from [nhsengland/MHSDS](https://github.com/nhsengland/MHSDS), translate T-SQL idioms to Postgres, credit it in the README
 - Full BI workflow: staging tables → cleaned views → analysis queries → multi-view dashboard with drill-down
-- Final week = catch-up/polish only
-- **Ship Sun 6 Nov** → LinkedIn post #4
+- Learning approach: apply Phase 2 CTEs to new dataset (retrieval), then add window functions (interleaving), theme 5 synthesizes both concepts
+- **Ship Sun 11 Oct** → LinkedIn post #4
 
-### Phase 4 — Polish + showcase (Mon 7 Nov – Sun 20 Nov, 2 weeks)
+### Phase 4 — Polish + showcase (Mon 12 Oct – Sun 26 Oct, 2 weeks)
 - Portfolio README polish, screenshots everywhere, project findings drafted from each project README
 - **LinkedIn post #5:** capstone portfolio complete
-- **Capstone complete ~Mon 13 Nov**
+- **Capstone complete Sun 26 Oct**
 
 ## Session protocol
 
-1. **Sunday, 15 min — card next week.** Write one session card per line in the project's SESSIONS.md: exact task, exact file. Weekday sessions must start with zero decisions.
-2. **Weekday session shape (1 hr):**
+1. **Sunday, 15 min — card next week.** Write session cards for the next 5 weekdays + 2 weekend blocks in the project's SESSIONS.md: exact task, exact file. Weekday sessions must start with zero decisions.
+2. **Weekday session shape (2 hrs):**
    - 5 min re-entry: read last commit message + the resume hook
-   - 45 min: work the card
-   - 10 min: commit, tick the card, write a one-line resume hook (e.g. "next: add region join to 03_analysis.sql")
-3. **Weekend (3 hrs):** two blocks with a real break between. Reserved for high-friction work — data loading, dashboard layout — that doesn't fit 1-hr slots.
+   - 110 min: work 2 task-chunks (e.g. data load + sanity check, or two analysis queries)
+   - 5 min: commit, tick the cards, write a one-line resume hook
+3. **Weekend (6 hrs):** two 3-hr blocks with a real break between. Reserved for high-friction work — bulk data loads, Tableau dashboard build, elaboration/retrieval sessions — that doesn't fit weekday slots.
 4. **Streak = commits.** Every session ends in a commit. The GitHub contribution graph is the progress tracker; ticked cards stay visible in SESSIONS.md.
 5. **Public accountability:** LinkedIn post at each ship date (5 total, dates above).
 6. **Slip rule:** a missed session is skipped, never repaid. Resume at the next card. Two bad weeks in a row → cut project scope (drop analysis questions), never extend the timeline.
