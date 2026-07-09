@@ -1,0 +1,16 @@
+# Raw NHS data files — often 100MB+ (EPD monthly CSVs can exceed 5GB).
+# Keep small committed samples in data/sample/ only.
+*.csv
+*.xls
+*.xlsx
+*.zip
+!**/data/sample/*.csv
+
+# Tableau temp/backup files
+*.twbr
+*.tds
+.DS_Store
+
+# Postgres dumps
+*.dump
+*.sql.gz
