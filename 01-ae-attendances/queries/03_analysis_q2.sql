@@ -10,3 +10,8 @@ GROUP by org_name
 HAVING SUM(COALESCE(ae_attendances_type_1, 0) + COALESCE(ae_attendances_type_2, 0) + COALESCE(ae_attendances_other_dept, 0)) > 0
 ORDER by "4-hour breach rate" DESC
 LIMIT 10;
+
+-- Notes
+-- COALESCE to handle NULL values
+-- ::numeric to ensure decimal division, preventing 0 from integer division
+-- NULLIF to avoid the division by zero error when calculating the breach rate
