@@ -2,7 +2,7 @@
 
 One card per session. Do the card, commit, tick it, write the resume hook. Weekend blocks marked 🏋️ (high-friction work).
 
-**Resume hook (always current):** _start here → Week 1, card 1_
+**Resume hook (always current):** _start here → Week 2, card Fri (tidy scripts)_
 
 ## The 8 analysis questions (each becomes a `03_analysis_*.sql` script)
 
@@ -18,21 +18,21 @@ One card per session. Do the card, commit, tick it, write the resume hook. Weeke
 🎨 **Curiosity slot:** any question of your own against this data — counts as a full session.
 
 ## Week 1 (10–16 Jul) — load one month
-- [ ] Mon: download latest monthly file, convert to CSV, save to `data/` per data/README layout
-- [ ] Tue: adjust `01_create_tables.sql` columns to match real file; create table
-- [ ] Wed: `\copy` the CSV in; fix load errors (there will be some — that's the lesson)
-- [ ] Thu: write `02_load_clean.sql`: check row count, NULLs, duplicate org codes
-- [ ] Fri: answer Q1 (top 10 providers) — first `03_analysis_q1.sql`
-- [ ] 🏋️ Sat (3h): answer Q2 (breach rate); 20 min reading: aggregate functions + HAVING
-- [ ] 🏋️ Sun (3h): load 11 more months (loop the download/convert/copy routine); card week 2
+- [x] Mon: download latest monthly file, convert to CSV, save to `data/` per data/README layout
+- [x] Tue: adjust `01_create_tables.sql` columns to match real file; create table
+- [x] Wed: `\copy` the CSV in; fix load errors (there will be some — that's the lesson)
+- [x] Thu: write `02_load_clean.sql`: check row count, NULLs, duplicate org codes
+- [x] Fri: answer Q1 (top 10 providers) — first `03_analysis_q1.sql`
+- [x] 🏋️ Sat (3h): answer Q2 (breach rate); 20 min reading: aggregate functions + HAVING
+- [x] 🏋️ Sun (3h): load 11 more months (loop the download/convert/copy routine); card week 2
 
 ## Week 2 (17–23 Jul) — trends
-- [ ] Mon: Q3 (attendance trend) — GROUP BY period
-- [ ] Tue: Q4 (performance trend vs 95%)
-- [ ] Wed: Q5 (type-1 vs type-3, CASE)
-- [ ] Thu: Q6 (winter effect)
+- [x] Mon: Q3 (attendance trend) — GROUP BY period
+- [x] Tue: Q4 (performance trend vs 95%)
+- [x] Wed: Q5 (type-1 vs type-3, CASE)
+- [x] Thu: Q6 (winter effect)
 - [ ] Fri: tidy scripts: header comments, consistent formatting
-- [ ] 🏋️ Sat: Q7 (volume buckets); 20 min reading: CASE in aggregations
+- [x] 🏋️ Sat: Q7 (volume buckets); 20 min reading: CASE in aggregations
 - [ ] 🏋️ Sun: Q8 (year-on-year self-join — hardest query, fresh weekend brain); card week 3
 
 ## Week 3 (24–30 Jul) — Tableau basics

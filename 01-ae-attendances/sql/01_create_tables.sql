@@ -3,18 +3,29 @@
 -- Adjust columns to match the actual file after first download (column names
 -- shift slightly between years).
 
-CREATE TABLE IF NOT EXISTS ae_monthly (
-    period          date        NOT NULL,   -- first day of the month
-    org_code        text        NOT NULL,   -- ODS provider code
-    org_name        text        NOT NULL,
-    attendances_type1   integer,            -- major A&E departments
-    attendances_type2   integer,
-    attendances_type3   integer,
-    breaches_4hr_type1  integer,            -- attendances over 4 hours
-    breaches_4hr_type2  integer,
-    breaches_4hr_type3  integer,
-    emergency_admissions integer,
-    PRIMARY KEY (period, org_code)
+CREATE TABLE ae_stats (
+    period text,
+    org_code text,
+    parent_org text,
+    org_name text,
+    ae_attendances_type_1 integer,
+    ae_attendances_type_2 integer,
+    ae_attendances_other_dept integer,
+    ae_attendances_booked_type_1 integer,
+    ae_attendances_booked_type_2 integer,
+    ae_attendances_booked_other_dept integer,
+    over_4hrs_type_1 integer,
+    over_4hrs_type_2 integer,
+    over_4hrs_other_dept integer,
+    over_4hrs_booked_type_1 integer,
+    over_4hrs_booked_type_2 integer,
+    over_4hrs_booked_other_dept integer,
+    waited_4_12hrs_dta integer,
+    waited_12plus_hrs_dta integer,
+    emergency_admissions_type_1 integer,
+    emergency_admissions_type_2 integer,
+    emergency_admissions_other_dept integer,
+    other_emergency_admissions integer
 );
 
 -- Load pattern (run in psql after exporting the month to CSV):
