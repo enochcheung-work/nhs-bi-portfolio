@@ -1,3 +1,4 @@
+-- NOTE: written by Claude (AI assistant) as a dashboard-support extract for the Tableau build.
 -- Q10 (dashboard extract): rank and quartile-band providers by 4-hour performance
 -- (latest month), with the national peer median, for the benchmarking view.
 -- Window functions (RANK / NTILE / PERCENTILE_CONT) are pulled forward from Project 2

@@ -1,3 +1,4 @@
+-- NOTE: written by Claude (AI assistant) as a dashboard-support extract for the Tableau build.
 -- Q9 (dashboard extract): National A&E 4-hour KPIs for the latest month, RAG-rated,
 -- plus per-provider performance + RAG for the benchmarking view.
 -- Attendance/breach columns match q2 exactly (Type 1 + Type 2 + Other; booked appts excluded).
