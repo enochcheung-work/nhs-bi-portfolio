@@ -25,9 +25,16 @@ NHS England A&E Attendances and Emergency Admissions monthly statistics — see 
 
 ## Dashboard
 
+An operational A&E 4-hour performance dashboard modelled on a real NHS analytical product: a
+**RAG-rated KPI header** (national performance vs the 4-hour standard, with month-on-month movement)
+and **provider benchmarking** (quartile bands, league ranking, peer-median reference line), plus
+supporting trend and department-type views. Requirements and acceptance criteria are specified in
+**[tableau/DASHBOARD_SPEC.md](tableau/DASHBOARD_SPEC.md)**; it is fed by the extract queries
+`queries/03_analysis_q9_kpi.sql` and `queries/03_analysis_q10_benchmark.sql`.
+
 <!-- Tableau Public link + screenshot -->
 _Coming 23 Aug 2026._
 
 ## Skills demonstrated
 
-Joins · GROUP BY/HAVING · CASE · date handling · Excel→CSV→Postgres data wrangling · Tableau dashboard basics
+Joins · GROUP BY/HAVING · CASE · date handling · window functions (NTILE/RANK/PERCENTILE_CONT) · RAG performance classification · provider benchmarking · Excel→CSV→Postgres data wrangling · dashboard requirements spec · Tableau operational dashboard

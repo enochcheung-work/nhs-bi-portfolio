@@ -15,6 +15,11 @@ One card per session. Do the card, commit, tick it, write the resume hook. Weeke
 7. Do high-volume providers breach more? (bucket providers by attendance volume with CASE, compare breach rates)
 8. Which providers improved/worsened most year-on-year? (self-join on period)
 
+**Plus two dashboard-support extracts** (window functions, feed the Tableau build):
+
+9. RAG KPI header extract — national headline KPIs for the latest month, RAG-rated vs the 4-hour standard, + per-provider RAG. (`03_analysis_q9_kpi.sql`)
+10. Provider benchmarking extract — rank + quartile band + peer median. (`03_analysis_q10_benchmark.sql`)
+
 🎨 **Curiosity slot:** any question of your own against this data — counts as a full session.
 
 ## Week 1 (10–16 Jul) — load one month
@@ -35,23 +40,24 @@ One card per session. Do the card, commit, tick it, write the resume hook. Weeke
 - [x] 🏋️ Sat: Q7 (volume buckets); 20 min reading: CASE in aggregations
 - [ ] 🏋️ Sun: Q8 (year-on-year self-join — hardest query, fresh weekend brain); card week 3
 
-## Week 3 (24–30 Jul) — Tableau basics
-- [ ] Mon: connect Tableau Public to CSV export of Q3 result; first line chart
-- [ ] Tue: bar chart of Q2 (worst breach rates)
-- [ ] Wed: trend chart with 95% reference line (Q4)
-- [ ] Thu: type comparison chart (Q5)
-- [ ] Fri: explore: colors, tooltips, sorting — play, no deliverable
-- [ ] 🏋️ Sat: rough dashboard: combine 4 charts on one canvas
-- [ ] 🏋️ Sun: dashboard layout pass; card week 4
+## Week 3 (24–30 Jul) — extracts + core professional views
+Build to the spec: **[tableau/DASHBOARD_SPEC.md](tableau/DASHBOARD_SPEC.md)**. This is not "make 4 charts" — it's an operational NHS performance dashboard with a RAG KPI header and provider benchmarking. Read the spec first; the acceptance checklist is the definition of done.
+- [ ] Mon: write & run `03_analysis_q9_kpi.sql` (RAG KPI extract); paste result block, sanity-check national performance %
+- [ ] Tue: write & run `03_analysis_q10_benchmark.sql` (rank, NTILE quartiles, PERCENTILE_CONT median); paste result block
+- [ ] Wed: connect Tableau to the KPI + benchmark extracts; build the **RAG KPI header row** (RAG colour logic + MoM delta arrow)
+- [ ] Thu: build the **benchmarking view** — providers ranked, coloured by quartile band, peer-median reference line, worst-N readable
+- [ ] Fri: supporting views — national trend with 95% reference line (Q4); Type 1 vs Type 3 (Q5)
+- [ ] 🏋️ Sat: assemble all views on one canvas to the spec layout (KPI header on top, benchmark centre, supporting below)
+- [ ] 🏋️ Sun: RAG colour + colour-blind-safe pass (position/label, not colour alone); card week 4
 
-## Week 4 (31 Jul – 6 Aug) — dashboard polish
-- [ ] Mon: add filters (provider, month range)
-- [ ] Tue: titles, captions, source note ("Source: NHS England A&E statistics")
-- [ ] Wed: mobile/size check, fix overflow
-- [ ] Thu: publish to Tableau Public; link works logged out?
-- [ ] Fri: screenshot dashboard → `tableau/`
-- [ ] 🏋️ Sat: write README findings (3 bullets, each backed by a query)
-- [ ] 🏋️ Sun: full professional review; card week 5
+## Week 4 (31 Jul – 6 Aug) — polish to spec + ship
+- [ ] Mon: source note, period/refresh label, data-quality caveat footer (per spec Design & governance)
+- [ ] Tue: titles/captions; verify **every KPI number ties back to a query result** (spot-check vs pasted blocks)
+- [ ] Wed: size/overflow check; publish to Tableau Public; confirm it loads correctly logged out
+- [ ] Thu: screenshot → `tableau/`; walk the **acceptance checklist** in DASHBOARD_SPEC.md and fix every gap
+- [ ] Fri: fill README Findings (3 bullets, each backed by q4/q5/q9/q10)
+- [ ] 🏋️ Sat: full professional review against the spec; update root README table with the dashboard link
+- [ ] 🏋️ Sun: final polish or rest; card week 5
 
 ## Week 5 (7–14 Aug) — catch-up / ship. No new material.
 - [ ] Mon–Fri: finish any unticked cards, else polish or rest
